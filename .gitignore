@@ -1,0 +1,41 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Dependencias PHP
+/vendor/
+
+# Dependencias Node
+/node_modules/
+
+# Archivos de build o herramientas
+/dist/
+/build/
+/.cache/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Archivos de entorno y configuración local
+.env
+.env.local
+.env.backup
+
+# Archivos temporales o de IDE
+*.log
+*.tmp
+*.swp
+*.swo
+.idea/
+.vscode/
+*.bak
+
+# Archivos del sistema operativo
+__MACOSX/
+
+# Archivos de test o cobertura (si los usas)
+coverage/
+.phpunit.result.cache
+
+# Otros
+composer.phar
